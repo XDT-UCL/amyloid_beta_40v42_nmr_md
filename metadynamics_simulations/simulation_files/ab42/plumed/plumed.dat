@@ -1,4 +1,4 @@
-# this is the master plumed.dat file for metadynamic metainference simulations
+# this is the master plumed.dat file for parallel bias metadynamics simulations
 # RESTART
 
 # define groups
