@@ -1,0 +1,20 @@
+name: nmranalysis
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - matplotlib>=3.6
+  - numpy
+  - pandas
+  - lmfit
+  - joblib
+  - scipy
+  - shapely
+  - jupyterlab
+  - ipykernel
+  - notebook
+  - pip
+  - pip:
+    - nmrglue
+    - pytexit

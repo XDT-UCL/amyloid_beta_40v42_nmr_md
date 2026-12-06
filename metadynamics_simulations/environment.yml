@@ -1,0 +1,26 @@
+name: mdanalysis
+channels:
+  - defaults
+  - conda-forge
+  - anaconda
+dependencies:
+  - python=3.11
+  - mdtraj
+  - matplotlib
+  - pandas
+  - ipykernel
+  - notebook
+  - numpy
+  - jupyterlab
+  - lmfit
+  - anaconda::seaborn
+  - conda-forge::pytexit
+  - conda-forge::scikit-learn
+  - conda-forge::mdanalysis
+  - lxml
+  - pronto
+  - tqdm
+  - shapely
+  - conda-forge::biopython
+  - conda-forge::dssp=3.1.4
+  - conda-forge::mscorefonts
