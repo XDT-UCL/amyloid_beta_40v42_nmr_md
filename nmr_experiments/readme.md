@@ -3,7 +3,7 @@
 This repository contains scripts to reproduce analysis of the nuclear magnetic resonance spectroscopy (NMR) experiments reported in the manuscript titled "Monomeric Aβ40 and Aβ42 share similar solvation profiles but differ subtly in C-terminal structural propensity" by Silvey, Raza et al. 
 
 ## Reproducibility information 
-The NMR data acquisition parameter files, pulseprograms, output files, and processed files (.fid, .ft2, .ft3, and .ucsf) are hosted on Zenodo [`here`](https://zenodo.org/) for you to repeat the analysis yourself. Data was processed using NMRPipe (1) and NMRFAM-Sparky (2). 
+The NMR data acquisition parameter files, pulseprograms, output files, and processed files (.fid, .ft2, .ft3, and .ucsf) are hosted on Zenodo: [`https://doi.org/10.5281/zenodo.21649358`](https://doi.org/10.5281/zenodo.21649358) for the analysis to be repeated. Data was processed using NMRPipe (1) and NMRFAM-Sparky (2). 
 
 ## This directory contains:
 
